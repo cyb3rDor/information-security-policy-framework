@@ -1,8 +1,8 @@
-# ACME Healthcare  
-## Password Security and Credential Management Policy  
+# ACME Healthcare   - EXAMPLE
+## Password Security and Credential Management Policy  -  Example
 **Version:** 1.0  
-**Status:** Approved  
-**Last Updated:** 2025-01-01  
+**Status:** ______  
+**Last Updated:** ______  
 
 ---
 
