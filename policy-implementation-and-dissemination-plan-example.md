@@ -1,5 +1,5 @@
-# ACME Healthcare  
-## Information Security Policy Implementation and Dissemination Plan  
+# ACME Healthcare  - EXAMPLE
+## Information Security Policy Implementation and Dissemination Plan  - EXAMPLE
 
 **Version:** 1.0  
 **Status:** __________  
